@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>MY SCHOOL'S WEBPAGE</title>
+    </head>
+    <body>
+        <h1>
+            My School's Webpage
+        </h1>
+        <h2>
+            My school's name is <i>Government Girls High School, Zafarwal.</i><br>
+            It is located in <i>Zafarwal, Punjab.</i><br>
+            There are <mark>19 classrooms</mark>  in our school.<br>
+            There are five Grades in our school (Grade 6, Grade 7, Grade 8, Grade 9, Grade 10.)<br>
+            There are four sections in each Grade in our school(A<sup>*</sup>, A, B and C).<br>
+        </h2>
+    </body>
+</html>
